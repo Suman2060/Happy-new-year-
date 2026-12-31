@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=M+PLUS+Rounded+1c:wght@400;500;700;800&family=Noto+Sans+Devanagari:wght@400;500;600&family=Playfair+Display:ital,wght@1,500&display=swap');
+
+:root {
+  --sans: 'DM Sans', 'Segoe UI', sans-serif;
+  --rounded: 'M PLUS Rounded 1c', 'Trebuchet MS', sans-serif;
+  --serif: 'Playfair Display', Georgia, serif;
+  --deva: 'Noto Sans Devanagari', 'Mangal', 'DM Sans', sans-serif;
+  font-family: var(--sans);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  color: #f8f2e8;
+  background: #040817;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  min-height: 100%;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100svh;
+  margin: 0;
+  background: #040817;
+}
+
+button {
+  font-family: inherit;
+}
+
+::selection {
+  color: #101422;
+  background: #f5cd88;
+}
